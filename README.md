@@ -1,5 +1,4 @@
 # M. Mubeen Jaat Website
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <style>
